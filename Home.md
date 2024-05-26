@@ -1,16 +1,15 @@
 ![](../../pictures/name_logo.svg)
 
-> #### 一个用于系统异构联邦学习研究和部署的工具箱
+> #### A toolkit for system-heterogeneous federated learning research and deployment 
 
-## 快速开始
+## Getting Started
 
-- [HeFlwr 主页](https://github.com/QVQZZZ/HeFlwr)
-- [PyPI 主页](https://pypi.org/project/heflwr/)
-- [安装 HeFlwr](https://github.com/QVQZZZ/HeFlwr/blob/main/docs/zh/installation.md)
-- API 指引
-  - [heflwr.fed](https://github.com/QVQZZZ/HeFlwr/blob/main/docs/zh/api/fed.md)
-  - [heflwr.log](https://github.com/QVQZZZ/HeFlwr/blob/main/docs/zh/api/log.md)
-  - [heflwr.monitor](https://github.com/QVQZZZ/HeFlwr/blob/main/docs/zh/api/monitor.md)
-  - [heflwr.nn](https://github.com/QVQZZZ/HeFlwr/blob/main/docs/zh/api/fed.md)
-
+- [Homepage](https://github.com/QVQZZZ/HeFlwr)
+- [PyPI Homepage](https://pypi.org/project/heflwr/)
+- [Install HeFlwr](https://github.com/QVQZZZ/HeFlwr/blob/main/docs/en/installation.md)
+- API Reference
+  - [heflwr.fed](https://github.com/QVQZZZ/HeFlwr/blob/main/docs/en/api/fed.md)
+  - [heflwr.log](https://github.com/QVQZZZ/HeFlwr/blob/main/docs/en/api/log.md)
+  - [heflwr.monitor](https://github.com/QVQZZZ/HeFlwr/blob/main/docs/en/api/monitor.md)
+  - [heflwr.nn](https://github.com/QVQZZZ/HeFlwr/blob/main/docs/en/api/nn.md)
 
