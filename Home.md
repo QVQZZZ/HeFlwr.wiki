@@ -1,4 +1,4 @@
-![](../../pictures/name_logo.svg)
+![](https://github.com/QVQZZZ/HeFlwr/blob/main/pictures/name_logo.svg)
 
 > #### A toolkit for system-heterogeneous federated learning research and deployment 
 
