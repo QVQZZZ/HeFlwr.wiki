@@ -100,7 +100,7 @@ log identifier `identifier` (if `None`, a random string will be used instead), a
     monitor = RemoteMonitor(host="127.0.0.1:5000", interval=5, identifier=None, simple=True)
     ```
 The above initialization methods apply to both `process_monitor` and `thread_monitor`.
-For detailed information about the initialization parameters `identifier` and `simple` for `RemoteMonitor`, please refer to the [`heflwr.log` documentation](TODO).
+For detailed information about the initialization parameters `identifier` and `simple` for `RemoteMonitor`, please refer to the [`heflwr.log` documentation](https://github.com/QVQZZZ/HeFlwr/wiki/log.md).
 
 
 ## Setting Monitoring Metrics
