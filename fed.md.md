@@ -14,7 +14,7 @@ The `heflwr.fed` module provides APIs supporting PyTorch and Flower to facilitat
 > ) -> None
 Aggregate parameters from multiple client layers (`subset_layers`) into the global layer (`global_layer`),
 where the influence of each client layer on the global layer is proportional to its associated weight.
-For the definition of `SUPPORT_LAYER`, please refer to [`heflwr.nn` documentation](TODO).
+For the definition of `SUPPORT_LAYER`, please refer to [`heflwr.nn` documentation](https://github.com/QVQZZZ/HeFlwr/wiki/nn.md).
 
 ### Parameters
 - **global_layer** (<font color=#ED564A>_heflwr.nn.SUPPORT_LAYER_</font>) - The global parameter layer to aggregate as the target.
