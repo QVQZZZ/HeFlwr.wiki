@@ -1,1 +1,1 @@
-[Installation](https://github.com/QVQZZZ/HeFlwr/wiki/Installation.md) - [heflwr.fed]() - [heflwr.log]() - [heflwr.monitor]() - [heflwr.nn]()
+[Installation](https://github.com/QVQZZZ/HeFlwr/wiki/Installation.md) - [heflwr.fed](https://github.com/QVQZZZ/HeFlwr/wiki/fed.md) - [heflwr.log](https://github.com/QVQZZZ/HeFlwr/wiki/log.md) - [heflwr.monitor](https://github.com/QVQZZZ/HeFlwr/wiki/monitor.md) - [heflwr.nn](https://github.com/QVQZZZ/HeFlwr/wiki/nn.md)
